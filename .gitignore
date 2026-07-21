@@ -1,0 +1,12 @@
+node_modules
+.next
+tsconfig.tsbuildinfo
+viz360.db
+data/*.db
+data/*.db-*
+data/.viz360-*
+data/uploads/
+playwright-report
+test-results
+.env.local
+.DS_Store
